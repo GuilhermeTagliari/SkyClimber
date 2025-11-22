@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a5c1d9a47d79bf749a83fa2872fc4c55
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - spawner: {instanceID: 0}
+  - distanceCounter: {instanceID: 0}
+  - sfxSource: {instanceID: 0}
+  - jumpSfx: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

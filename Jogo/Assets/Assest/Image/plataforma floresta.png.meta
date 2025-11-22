@@ -1,0 +1,3354 @@
+fileFormatVersion: 2
+guid: 35e9c0930ffd5f346b43c42ab6849ab4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8845500904715396342
+    second: plataforma floresta_0
+  - first:
+      213: -4718568092658773271
+    second: plataforma floresta_1
+  - first:
+      213: 262824318871620630
+    second: plataforma floresta_2
+  - first:
+      213: -5003072380230865848
+    second: plataforma floresta_3
+  - first:
+      213: -5121864066826845995
+    second: plataforma floresta_4
+  - first:
+      213: -5075764428089572755
+    second: plataforma floresta_5
+  - first:
+      213: 5854937875333099455
+    second: plataforma floresta_6
+  - first:
+      213: -1016574674146487573
+    second: plataforma floresta_7
+  - first:
+      213: 1972076050002370443
+    second: plataforma floresta_8
+  - first:
+      213: 5888601975577297619
+    second: plataforma floresta_9
+  - first:
+      213: 2735211694955228406
+    second: plataforma floresta_10
+  - first:
+      213: 3636291773378852169
+    second: plataforma floresta_11
+  - first:
+      213: -3445233733017851227
+    second: plataforma floresta_12
+  - first:
+      213: -6204095732599393922
+    second: plataforma floresta_13
+  - first:
+      213: -144298777288826214
+    second: plataforma floresta_14
+  - first:
+      213: -1351435319870445843
+    second: plataforma floresta_15
+  - first:
+      213: -644127455737987016
+    second: plataforma floresta_16
+  - first:
+      213: 8522485567804282882
+    second: plataforma floresta_17
+  - first:
+      213: 1165554493236667458
+    second: plataforma floresta_18
+  - first:
+      213: -2368589931416924117
+    second: plataforma floresta_19
+  - first:
+      213: 1064027736347574528
+    second: plataforma floresta_20
+  - first:
+      213: -5903962771045548798
+    second: plataforma floresta_21
+  - first:
+      213: -5766714909319609411
+    second: plataforma floresta_22
+  - first:
+      213: 221750576547148642
+    second: plataforma floresta_23
+  - first:
+      213: -2430518312741928308
+    second: plataforma floresta_24
+  - first:
+      213: -4703130178366491428
+    second: plataforma floresta_25
+  - first:
+      213: 4308861372530893342
+    second: plataforma floresta_26
+  - first:
+      213: -795399339333763294
+    second: plataforma floresta_27
+  - first:
+      213: -6824763737005985557
+    second: plataforma floresta_28
+  - first:
+      213: 2000731499185865521
+    second: plataforma floresta_29
+  - first:
+      213: -1791666128959881467
+    second: plataforma floresta_30
+  - first:
+      213: 8875374353984458876
+    second: plataforma floresta_31
+  - first:
+      213: 52834974464875635
+    second: plataforma floresta_32
+  - first:
+      213: 1124137330564223857
+    second: plataforma floresta_33
+  - first:
+      213: 4556428047986937761
+    second: plataforma floresta_34
+  - first:
+      213: -1259261180501029071
+    second: plataforma floresta_35
+  - first:
+      213: -7256494278950556109
+    second: plataforma floresta_36
+  - first:
+      213: -1724085971782930061
+    second: plataforma floresta_37
+  - first:
+      213: -1255478453071246701
+    second: plataforma floresta_38
+  - first:
+      213: 5850101391940076170
+    second: plataforma floresta_39
+  - first:
+      213: -1195968669119316246
+    second: plataforma floresta_40
+  - first:
+      213: 1943993678878348534
+    second: plataforma floresta_41
+  - first:
+      213: -2144058789511218574
+    second: plataforma floresta_42
+  - first:
+      213: -7700797661231844572
+    second: plataforma floresta_43
+  - first:
+      213: -4059013516818768159
+    second: plataforma floresta_44
+  - first:
+      213: -8245528351515112516
+    second: plataforma floresta_45
+  - first:
+      213: -6880728951587495404
+    second: plataforma floresta_46
+  - first:
+      213: 8551020007120683150
+    second: plataforma floresta_47
+  - first:
+      213: 2453931761465066030
+    second: plataforma floresta_48
+  - first:
+      213: -1397037851100647759
+    second: plataforma floresta_49
+  - first:
+      213: 5047425153232375018
+    second: plataforma floresta_50
+  - first:
+      213: 719878750189274012
+    second: plataforma floresta_51
+  - first:
+      213: -391337313407243551
+    second: plataforma floresta_52
+  - first:
+      213: 6180249595731017624
+    second: plataforma floresta_53
+  - first:
+      213: -5306705392336851759
+    second: plataforma floresta_54
+  - first:
+      213: 5818247386531545113
+    second: plataforma floresta_55
+  - first:
+      213: 7562263682179261083
+    second: plataforma floresta_56
+  - first:
+      213: 4089369047706646595
+    second: plataforma floresta_57
+  - first:
+      213: 4908873961541688031
+    second: plataforma floresta_58
+  - first:
+      213: 6270005727761377296
+    second: plataforma floresta_59
+  - first:
+      213: 979558424539059947
+    second: plataforma floresta_60
+  - first:
+      213: 7485122136227379146
+    second: plataforma floresta_61
+  - first:
+      213: -4191125459512380661
+    second: plataforma floresta_62
+  - first:
+      213: 174327649831821269
+    second: plataforma floresta_63
+  - first:
+      213: 2168634003485811113
+    second: plataforma floresta_64
+  - first:
+      213: -2897182427713253593
+    second: plataforma floresta_65
+  - first:
+      213: 5936331634772763322
+    second: plataforma floresta_66
+  - first:
+      213: 8335860263728599829
+    second: plataforma floresta_67
+  - first:
+      213: 1304074051752818590
+    second: plataforma floresta_68
+  - first:
+      213: -1046581684088763446
+    second: plataforma floresta_69
+  - first:
+      213: -1600609296320343492
+    second: plataforma floresta_70
+  - first:
+      213: 793750523430729760
+    second: plataforma floresta_71
+  - first:
+      213: 7167166859415334466
+    second: plataforma floresta_72
+  - first:
+      213: -41959229712171370
+    second: plataforma floresta_73
+  - first:
+      213: 3595759591362277795
+    second: plataforma floresta_74
+  - first:
+      213: -3878693977237665441
+    second: plataforma floresta_75
+  - first:
+      213: 651724422838306793
+    second: plataforma floresta_76
+  - first:
+      213: -1154983575180772994
+    second: plataforma floresta_77
+  - first:
+      213: -4994965968660757324
+    second: plataforma floresta_78
+  - first:
+      213: -4582741629251235691
+    second: plataforma floresta_79
+  - first:
+      213: 7822539584563242828
+    second: plataforma floresta_80
+  - first:
+      213: 3407311855199370711
+    second: plataforma floresta_81
+  - first:
+      213: -2695471145534787133
+    second: plataforma floresta_82
+  - first:
+      213: -600668311941141682
+    second: plataforma floresta_83
+  - first:
+      213: 8751612844949196843
+    second: plataforma floresta_84
+  - first:
+      213: 3204215353418842437
+    second: plataforma floresta_85
+  - first:
+      213: -6821143683103333243
+    second: plataforma floresta_86
+  - first:
+      213: 1398864611433098341
+    second: plataforma floresta_87
+  - first:
+      213: -7661097146288753910
+    second: plataforma floresta_88
+  - first:
+      213: 5055639456108900939
+    second: plataforma floresta_89
+  - first:
+      213: -1395308825973243057
+    second: plataforma floresta_90
+  - first:
+      213: -2483911987970713340
+    second: plataforma floresta_91
+  - first:
+      213: -6670281908642431033
+    second: plataforma floresta_92
+  - first:
+      213: 6911445348337218963
+    second: plataforma floresta_93
+  - first:
+      213: -4655864588021197624
+    second: plataforma floresta_94
+  - first:
+      213: 4741599661021593855
+    second: plataforma floresta_95
+  - first:
+      213: -5853366901012934369
+    second: plataforma floresta_96
+  - first:
+      213: -5574327001556834380
+    second: plataforma floresta_97
+  - first:
+      213: -6986727721389810031
+    second: plataforma floresta_98
+  - first:
+      213: 5853000695059838057
+    second: plataforma floresta_99
+  - first:
+      213: 7350304146298905124
+    second: plataforma floresta_100
+  - first:
+      213: 9003822355108164980
+    second: plataforma floresta_101
+  - first:
+      213: 71943561822250739
+    second: plataforma floresta_102
+  - first:
+      213: 249733492772296976
+    second: plataforma floresta_103
+  - first:
+      213: 5093577466259293883
+    second: plataforma floresta_104
+  - first:
+      213: -4055194791910724661
+    second: plataforma floresta_105
+  - first:
+      213: -8328026762624203265
+    second: plataforma floresta_106
+  - first:
+      213: 3945304079863645753
+    second: plataforma floresta_107
+  - first:
+      213: -8246537609555905356
+    second: plataforma floresta_108
+  - first:
+      213: -3742756040170897543
+    second: plataforma floresta_109
+  - first:
+      213: -9212100300611251865
+    second: plataforma floresta_110
+  - first:
+      213: 2464227904242452124
+    second: plataforma floresta_111
+  - first:
+      213: 1079402339643933730
+    second: plataforma floresta_112
+  - first:
+      213: -4610120331422920265
+    second: plataforma floresta_113
+  - first:
+      213: 535741617569937334
+    second: plataforma floresta_114
+  - first:
+      213: 8775192579401975547
+    second: plataforma floresta_115
+  - first:
+      213: 2996421321028705849
+    second: plataforma floresta_116
+  - first:
+      213: -3296763400421477731
+    second: plataforma floresta_117
+  - first:
+      213: 5651494540272484146
+    second: plataforma floresta_118
+  - first:
+      213: 5302793823473171512
+    second: plataforma floresta_119
+  - first:
+      213: 2781155016369457217
+    second: plataforma floresta_120
+  - first:
+      213: -500046723967831977
+    second: plataforma floresta_121
+  - first:
+      213: -5324399716170562899
+    second: plataforma floresta_122
+  - first:
+      213: -4487711687166420307
+    second: plataforma floresta_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: plataforma floresta_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 300
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f425f5153881ca70800000000000000
+      internalID: 8845500904715396342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 88
+        height: 640
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2d49cd157448eb0800000000000000
+      internalID: -4718568092658773271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_2
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 862
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c4da4535db5a300800000000000000
+      internalID: 262824318871620630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_3
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 852
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c65c67d24819ab0800000000000000
+      internalID: -5003072380230865848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_4
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 836
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0c2fc94cb7be8b0800000000000000
+      internalID: -5121864066826845995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_5
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 814
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62482c25234f89b0800000000000000
+      internalID: -5075764428089572755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_6
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 797
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfa5311afae04150800000000000000
+      internalID: 5854937875333099455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_7
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 691
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be217db48b664e1f0800000000000000
+      internalID: -1016574674146487573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_8
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 630
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f527e08b83e5b10800000000000000
+      internalID: 1972076050002370443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_9
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 526
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2c2f13c4488b150800000000000000
+      internalID: 5888601975577297619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_10
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 492
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcec477b8c65f520800000000000000
+      internalID: 2735211694955228406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_11
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 963
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945fbeb1a14b67230800000000000000
+      internalID: 3636291773378852169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_12
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 934
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa27476c221030d0800000000000000
+      internalID: -3445233733017851227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_13
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 899
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7175e94dcf96e9a0800000000000000
+      internalID: -6204095732599393922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_14
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 891
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a922d2ec6095ffdf0800000000000000
+      internalID: -144298777288826214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_15
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 844
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6a43e9cbcbe3de0800000000000000
+      internalID: -1351435319870445843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_16
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 819
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83049a2ed799f07f0800000000000000
+      internalID: -644127455737987016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_17
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 774
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2081e584873f54670800000000000000
+      internalID: 8522485567804282882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_18
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 758
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2446bbfd2a1ec2010800000000000000
+      internalID: 1165554493236667458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 667
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20d357b104112fd0800000000000000
+      internalID: -2368589931416924117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_20
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 651
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0010928b69f24ce00800000000000000
+      internalID: 1064027736347574528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_21
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 484
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20df2b8e329e01ea0800000000000000
+      internalID: -5903962771045548798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_22
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 406
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db34e05e75388ffa0800000000000000
+      internalID: -5766714909319609411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_23
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 971
+        width: 8
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263b4d779f0d31300800000000000000
+      internalID: 221750576547148642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_24
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 948
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c828fe4d870154ed0800000000000000
+      internalID: -2430518312741928308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_25
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 942
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4bb0265002bbeb0800000000000000
+      internalID: -4703130178366491428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_26
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 788
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e122b18c6962ccb30800000000000000
+      internalID: 4308861372530893342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_27
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 768
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f3e6cd38c26f4f0800000000000000
+      internalID: -795399339333763294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_28
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 750
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be07ac35a819941a0800000000000000
+      internalID: -6824763737005985557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_29
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 719
+        width: 8
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13388ebb2b604cb10800000000000000
+      internalID: 2000731499185865521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_30
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 620
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f3f3bf529b227e0800000000000000
+      internalID: -1791666128959881467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_31
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 614
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c701bd183f9ab2b70800000000000000
+      internalID: 8875374353984458876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_32
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 606
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c12bc1125bbb000800000000000000
+      internalID: 52834974464875635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_33
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 566
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173590b32fcb99f00800000000000000
+      internalID: 1124137330564223857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_34
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 518
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af43ec2b2fab3f30800000000000000
+      internalID: 4556428047986937761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_35
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 470
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f0cc0d0a4368ee0800000000000000
+      internalID: -1259261180501029071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_36
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 452
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e6f7c56e0cb4b90800000000000000
+      internalID: -7256494278950556109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_37
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 446
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371f4a971f0d218e0800000000000000
+      internalID: -1724085971782930061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_38
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 422
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a088daff4a39ee0800000000000000
+      internalID: -1255478453071246701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_39
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 388
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a824b96883cbf2150800000000000000
+      internalID: 5850101391940076170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_40
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 374
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee75aaf4d0176fe0800000000000000
+      internalID: -1195968669119316246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_41
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 884
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4162383f37afa10800000000000000
+      internalID: 1943993678878348534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_42
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 710
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a31a104e5ce32e0800000000000000
+      internalID: -2144058789511218574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_43
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 998
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423fd13e355412590800000000000000
+      internalID: -7700797661231844572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_44
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 919
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee128746bc7ba7c0800000000000000
+      internalID: -4059013516818768159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_45
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 660
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb8786a6aff19d80800000000000000
+      internalID: -8245528351515112516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_46
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 646
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412a1e4697db280a0800000000000000
+      internalID: -6880728951587495404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_47
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 596
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80cfa724635ba670800000000000000
+      internalID: 8551020007120683150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_48
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 462
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e228c218fed1e0220800000000000000
+      internalID: 2453931761465066030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_49
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 571
+        width: 745
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1beee5be979bc9ce0800000000000000
+      internalID: -1397037851100647759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_50
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 0
+        width: 838
+        height: 774
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec89c83f6e0c0640800000000000000
+      internalID: 5047425153232375018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_51
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 850
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c934262c8e58df900800000000000000
+      internalID: 719878750189274012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_52
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 894
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea610f69c0b19af0800000000000000
+      internalID: -391337313407243551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_53
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 834
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f7cc05348a4c550800000000000000
+      internalID: 6180249595731017624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_54
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 824
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcac12df8bca56b0800000000000000
+      internalID: -5306705392336851759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_55
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 792
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910ce81fb219eb050800000000000000
+      internalID: 5818247386531545113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_56
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 768
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92e12a90ce82f860800000000000000
+      internalID: 7562263682179261083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_57
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 779
+        width: 39
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34838048b7b50c830800000000000000
+      internalID: 4089369047706646595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_58
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 773
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda5bd41cd2df1440800000000000000
+      internalID: 4908873961541688031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_59
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 827
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018a1ee4df8830750800000000000000
+      internalID: 6270005727761377296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_60
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 935
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6546b7237189d00800000000000000
+      internalID: 979558424539059947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_61
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 864
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7fe3eccee70e760800000000000000
+      internalID: 7485122136227379146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_62
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 0
+        width: 475
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b033ba0a99126d5c0800000000000000
+      internalID: -4191125459512380661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_63
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 970
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df11cae2165b6200800000000000000
+      internalID: 174327649831821269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_64
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 962
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1ea91e229881e10800000000000000
+      internalID: 2168634003485811113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_65
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 904
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fc5a29ee32bc7d0800000000000000
+      internalID: -2897182427713253593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_66
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 897
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab26b877b26126250800000000000000
+      internalID: 5936331634772763322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_67
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 874
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51356dc9ebceea370800000000000000
+      internalID: 8335860263728599829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_68
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 863
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97f787d070091210800000000000000
+      internalID: 1304074051752818590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_69
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 857
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb857bd08bc971f0800000000000000
+      internalID: -1046581684088763446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_70
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 825
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3253ac435e79c9e0800000000000000
+      internalID: -1600609296320343492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_71
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 817
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0287e5545e7f30b00800000000000000
+      internalID: 793750523430729760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_72
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 802
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e276d0944e67360800000000000000
+      internalID: 7167166859415334466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_73
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 954
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ef4f98d4eea6ff0800000000000000
+      internalID: -41959229712171370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_74
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 946
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a13ad41c44b6e130800000000000000
+      internalID: 3595759591362277795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_75
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 929
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f594d4eb06c1c2ac0800000000000000
+      internalID: -3878693977237665441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_76
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 850
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e749bad8e36b0900800000000000000
+      internalID: 651724422838306793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_77
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 832
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7970f7ce8ca8ffe0800000000000000
+      internalID: -1154983575180772994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_78
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 809
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b48fcc7ae05eaab0800000000000000
+      internalID: -4994965968660757324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_79
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 794
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590d513c4c4d660c0800000000000000
+      internalID: -4582741629251235691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_80
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 342
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47e25b7e4e3f8c60800000000000000
+      internalID: 7822539584563242828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_81
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 350
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddb2206414394f20800000000000000
+      internalID: 3407311855199370711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_82
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 343
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1751c3643c79ad0800000000000000
+      internalID: -2695471145534787133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_83
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 346
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b2aee4a5ff9a7f0800000000000000
+      internalID: -600668311941141682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_84
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 332
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2051f2b389f37970800000000000000
+      internalID: 8751612844949196843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_85
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 316
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541026423e8a77c20800000000000000
+      internalID: 3204215353418842437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_86
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 310
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584e9bec5fd6651a0800000000000000
+      internalID: -6821143683103333243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_87
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 302
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ca55dd3f3c96310800000000000000
+      internalID: 1398864611433098341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_88
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 286
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0333b55cb05ea590800000000000000
+      internalID: -7661097146288753910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_89
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 278
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42f1d5ac4d392640800000000000000
+      internalID: 5055639456108900939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_90
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 271
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43c5e3f30ed2ace0800000000000000
+      internalID: -1395308825973243057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_91
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 260
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409dbaf053f578dd0800000000000000
+      internalID: -2483911987970713340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_92
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 254
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf37abd1f56e63a0800000000000000
+      internalID: -6670281908642431033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_93
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 246
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3957a280de26aef50800000000000000
+      internalID: 6911445348337218963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_94
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 236
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c41da433db036fb0800000000000000
+      internalID: -4655864588021197624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_95
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 220
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff00e4605cb8dc140800000000000000
+      internalID: 4741599661021593855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_96
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 214
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f115815e0d9a4cea0800000000000000
+      internalID: -5853366901012934369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_97
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 206
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7265a402304a2b0800000000000000
+      internalID: -5574327001556834380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_98
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 190
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e9f2897282a0f90800000000000000
+      internalID: -6986727721389810031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_99
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 198
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964f7232f190a3150800000000000000
+      internalID: 5853000695059838057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_100
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 164
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4222a3f6da6810660800000000000000
+      internalID: 7350304146298905124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_101
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 180
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47571f84ab004fc70800000000000000
+      internalID: 9003822355108164980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_102
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 158
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6aa4ec9489ff000800000000000000
+      internalID: 71943561822250739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_103
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 150
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019d53dd94b377300800000000000000
+      internalID: 249733492772296976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_104
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 135
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6c158f7b500b640800000000000000
+      internalID: 5093577466259293883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_105
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 142
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcba52572dd09b7c0800000000000000
+      internalID: -4055194791910724661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_106
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 126
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff586dd78c7ec6c80800000000000000
+      internalID: -8328026762624203265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_107
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 110
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9360c23582980c630800000000000000
+      internalID: 3945304079863645753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_108
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 86
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b475837cb96e8d80800000000000000
+      internalID: -8246537609555905356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_109
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 75
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f7aa0263f0f0cc0800000000000000
+      internalID: -3742756040170897543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_110
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 67
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7611cca959b082080800000000000000
+      internalID: -9212100300611251865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_111
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 62
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c960afd0932b23220800000000000000
+      internalID: 2464227904242452124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_112
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 43
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224c33085becafe00800000000000000
+      internalID: 1079402339643933730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_113
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 53
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b11bb9ebff8500c0800000000000000
+      internalID: -4610120331422920265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_114
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 47
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b736a6a9265f6700800000000000000
+      internalID: 535741617569937334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_115
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 35
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf606e2782fb7c970800000000000000
+      internalID: 8775192579401975547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_116
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e9255d05d659920800000000000000
+      internalID: 2996421321028705849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_117
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 22
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d927e51872b8f32d0800000000000000
+      internalID: -3296763400421477731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_118
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 24
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f300b67542e6e40800000000000000
+      internalID: 5651494540272484146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_119
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 24
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cf04513ee479940800000000000000
+      internalID: 5302793823473171512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_120
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 11
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1484fff80c5a89620800000000000000
+      internalID: 2781155016369457217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_121
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 6
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750bcc6672a7f09f0800000000000000
+      internalID: -500046723967831977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_122
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 10
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da286730baeeb16b0800000000000000
+      internalID: -5324399716170562899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plataforma floresta_123
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa93185ff178b1c0800000000000000
+      internalID: -4487711687166420307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      plataforma floresta_0: 8845500904715396342
+      plataforma floresta_1: -4718568092658773271
+      plataforma floresta_10: 2735211694955228406
+      plataforma floresta_100: 7350304146298905124
+      plataforma floresta_101: 9003822355108164980
+      plataforma floresta_102: 71943561822250739
+      plataforma floresta_103: 249733492772296976
+      plataforma floresta_104: 5093577466259293883
+      plataforma floresta_105: -4055194791910724661
+      plataforma floresta_106: -8328026762624203265
+      plataforma floresta_107: 3945304079863645753
+      plataforma floresta_108: -8246537609555905356
+      plataforma floresta_109: -3742756040170897543
+      plataforma floresta_11: 3636291773378852169
+      plataforma floresta_110: -9212100300611251865
+      plataforma floresta_111: 2464227904242452124
+      plataforma floresta_112: 1079402339643933730
+      plataforma floresta_113: -4610120331422920265
+      plataforma floresta_114: 535741617569937334
+      plataforma floresta_115: 8775192579401975547
+      plataforma floresta_116: 2996421321028705849
+      plataforma floresta_117: -3296763400421477731
+      plataforma floresta_118: 5651494540272484146
+      plataforma floresta_119: 5302793823473171512
+      plataforma floresta_12: -3445233733017851227
+      plataforma floresta_120: 2781155016369457217
+      plataforma floresta_121: -500046723967831977
+      plataforma floresta_122: -5324399716170562899
+      plataforma floresta_123: -4487711687166420307
+      plataforma floresta_13: -6204095732599393922
+      plataforma floresta_14: -144298777288826214
+      plataforma floresta_15: -1351435319870445843
+      plataforma floresta_16: -644127455737987016
+      plataforma floresta_17: 8522485567804282882
+      plataforma floresta_18: 1165554493236667458
+      plataforma floresta_19: -2368589931416924117
+      plataforma floresta_2: 262824318871620630
+      plataforma floresta_20: 1064027736347574528
+      plataforma floresta_21: -5903962771045548798
+      plataforma floresta_22: -5766714909319609411
+      plataforma floresta_23: 221750576547148642
+      plataforma floresta_24: -2430518312741928308
+      plataforma floresta_25: -4703130178366491428
+      plataforma floresta_26: 4308861372530893342
+      plataforma floresta_27: -795399339333763294
+      plataforma floresta_28: -6824763737005985557
+      plataforma floresta_29: 2000731499185865521
+      plataforma floresta_3: -5003072380230865848
+      plataforma floresta_30: -1791666128959881467
+      plataforma floresta_31: 8875374353984458876
+      plataforma floresta_32: 52834974464875635
+      plataforma floresta_33: 1124137330564223857
+      plataforma floresta_34: 4556428047986937761
+      plataforma floresta_35: -1259261180501029071
+      plataforma floresta_36: -7256494278950556109
+      plataforma floresta_37: -1724085971782930061
+      plataforma floresta_38: -1255478453071246701
+      plataforma floresta_39: 5850101391940076170
+      plataforma floresta_4: -5121864066826845995
+      plataforma floresta_40: -1195968669119316246
+      plataforma floresta_41: 1943993678878348534
+      plataforma floresta_42: -2144058789511218574
+      plataforma floresta_43: -7700797661231844572
+      plataforma floresta_44: -4059013516818768159
+      plataforma floresta_45: -8245528351515112516
+      plataforma floresta_46: -6880728951587495404
+      plataforma floresta_47: 8551020007120683150
+      plataforma floresta_48: 2453931761465066030
+      plataforma floresta_49: -1397037851100647759
+      plataforma floresta_5: -5075764428089572755
+      plataforma floresta_50: 5047425153232375018
+      plataforma floresta_51: 719878750189274012
+      plataforma floresta_52: -391337313407243551
+      plataforma floresta_53: 6180249595731017624
+      plataforma floresta_54: -5306705392336851759
+      plataforma floresta_55: 5818247386531545113
+      plataforma floresta_56: 7562263682179261083
+      plataforma floresta_57: 4089369047706646595
+      plataforma floresta_58: 4908873961541688031
+      plataforma floresta_59: 6270005727761377296
+      plataforma floresta_6: 5854937875333099455
+      plataforma floresta_60: 979558424539059947
+      plataforma floresta_61: 7485122136227379146
+      plataforma floresta_62: -4191125459512380661
+      plataforma floresta_63: 174327649831821269
+      plataforma floresta_64: 2168634003485811113
+      plataforma floresta_65: -2897182427713253593
+      plataforma floresta_66: 5936331634772763322
+      plataforma floresta_67: 8335860263728599829
+      plataforma floresta_68: 1304074051752818590
+      plataforma floresta_69: -1046581684088763446
+      plataforma floresta_7: -1016574674146487573
+      plataforma floresta_70: -1600609296320343492
+      plataforma floresta_71: 793750523430729760
+      plataforma floresta_72: 7167166859415334466
+      plataforma floresta_73: -41959229712171370
+      plataforma floresta_74: 3595759591362277795
+      plataforma floresta_75: -3878693977237665441
+      plataforma floresta_76: 651724422838306793
+      plataforma floresta_77: -1154983575180772994
+      plataforma floresta_78: -4994965968660757324
+      plataforma floresta_79: -4582741629251235691
+      plataforma floresta_8: 1972076050002370443
+      plataforma floresta_80: 7822539584563242828
+      plataforma floresta_81: 3407311855199370711
+      plataforma floresta_82: -2695471145534787133
+      plataforma floresta_83: -600668311941141682
+      plataforma floresta_84: 8751612844949196843
+      plataforma floresta_85: 3204215353418842437
+      plataforma floresta_86: -6821143683103333243
+      plataforma floresta_87: 1398864611433098341
+      plataforma floresta_88: -7661097146288753910
+      plataforma floresta_89: 5055639456108900939
+      plataforma floresta_9: 5888601975577297619
+      plataforma floresta_90: -1395308825973243057
+      plataforma floresta_91: -2483911987970713340
+      plataforma floresta_92: -6670281908642431033
+      plataforma floresta_93: 6911445348337218963
+      plataforma floresta_94: -4655864588021197624
+      plataforma floresta_95: 4741599661021593855
+      plataforma floresta_96: -5853366901012934369
+      plataforma floresta_97: -5574327001556834380
+      plataforma floresta_98: -6986727721389810031
+      plataforma floresta_99: 5853000695059838057
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

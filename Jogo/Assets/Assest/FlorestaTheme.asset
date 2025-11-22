@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9fe71b325863e54c93f60f1d890bfa1, type: 3}
+  m_Name: FlorestaTheme
+  m_EditorClassIdentifier: Assembly-CSharp::BackgroundThemeSO
+  themeName: floresta
+  backgroundMaterial: {fileID: 2100000, guid: 37f910bf1b5384c40aff2181ad86fc71, type: 2}
+  platformSprite: {fileID: 8845500904715396342, guid: 35e9c0930ffd5f346b43c42ab6849ab4, type: 3}
+  basePlatformSprite: {fileID: 8845500904715396342, guid: 35e9c0930ffd5f346b43c42ab6849ab4, type: 3}
+  enemySprite: {fileID: -5690671535245498923, guid: 3a4e310a5e2c279418a1de4c65a4f3aa, type: 3}
+  globalTint: {r: 1, g: 1, b: 1, a: 1}
+  baseZ: 10
+  zStep: -0.1

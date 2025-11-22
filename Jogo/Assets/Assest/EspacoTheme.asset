@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9fe71b325863e54c93f60f1d890bfa1, type: 3}
+  m_Name: EspacoTheme
+  m_EditorClassIdentifier: Assembly-CSharp::BackgroundThemeSO
+  themeName: espaco
+  backgroundMaterial: {fileID: 2100000, guid: 6d657f3cd3292f649aba48fc89d72c6f, type: 2}
+  platformSprite: {fileID: -1394237044460061683, guid: bc84ecdb98e50364abfe8e6facd9368a, type: 3}
+  basePlatformSprite: {fileID: -1394237044460061683, guid: bc84ecdb98e50364abfe8e6facd9368a, type: 3}
+  enemySprite: {fileID: 1333401826788945531, guid: afbc923a15681984d83a11eca8fe5c61, type: 3}
+  globalTint: {r: 1, g: 1, b: 1, a: 1}
+  baseZ: 10
+  zStep: -0.1
